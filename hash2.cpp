@@ -56,7 +56,7 @@ public:
 
 int main() {
     Solution s;
-    vector<string> strs = {"eat", "tea", "tan", "ate", "nat", "bat"};
+    vector<string> strs = {"eat", "tea", "tan", "ate", "nat", "eta"};
 
     vector<vector<string>> result = s.groupAnagrams(strs);
     for (const auto& group : result) {
